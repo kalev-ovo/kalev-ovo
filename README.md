@@ -7,7 +7,7 @@
 
 我好奇自己执黑还是执白胜率更高，就用 Vue 写了个[棋局分析页](https://kalev-ovo.github.io/post/vue-go-analysis/)，导入野狐棋谱就能看。
 
-[个人博客](https://kalev-ovo.github.io/)　·　[LeetCode](https://leetcode.cn/u/kalev/)　·　[Kaggle](https://www.kaggle.com/kalevyang/code)
+[个人网站](https://kalev.cn/)　·　[LeetCode](https://leetcode.cn/u/kalev/)　·　[Kaggle](https://www.kaggle.com/kalevyang/code)
 
 ### 精选项目
 
