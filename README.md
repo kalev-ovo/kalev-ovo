@@ -3,10 +3,6 @@
   <img src="./assets/day.png" width="100%" alt="Kalev 的海边书桌，棋盘旁的电脑亮着 ovo，一只猫趴在显示器上打盹。">
 </picture>
 
-### 我写 Go，也下围棋
-
-我好奇自己执黑还是执白胜率更高，就用 Vue 写了个[棋局分析页](https://kalev-ovo.github.io/post/vue-go-analysis/)，导入野狐棋谱就能看。
-
 [个人网站](https://kalev.cn/)　·　[LeetCode](https://leetcode.cn/u/kalev/)　·　[Kaggle](https://www.kaggle.com/kalevyang/code)
 
 ### 精选项目
